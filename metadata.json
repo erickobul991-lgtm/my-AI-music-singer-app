@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Studio Companion",
+  "description": "An elegant, highly-polished AI sandbox and creative assistant powered by Gemini 3.5 Flash. Customize system roles, experiment with temperature parameters, and jump-start ideas with interactive presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
